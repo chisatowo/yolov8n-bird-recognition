@@ -1,0 +1,8 @@
+path: Bird.v20i.yolov8
+train: train/images
+val: test/images
+test: test/images
+
+nc: 5
+names: ['Burung Branjangan', 'Burung Jalak Bali', 'Burung Kenari', 'Burung Murai Batu', 'Burung Pentet']
+

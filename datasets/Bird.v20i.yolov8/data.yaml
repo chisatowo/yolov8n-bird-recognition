@@ -1,0 +1,14 @@
+path: Bird.v20i.yolov8
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Burung Branjangan', 'Burung Jalak Bali', 'Burung Kenari', 'Burung Murai Batu', 'Burung Pentet']
+
+roboflow:
+  workspace: skripsi-fgk5n
+  project: bird-ympuj
+  version: 20
+  license: Public Domain
+  url: https://universe.roboflow.com/skripsi-fgk5n/bird-ympuj/dataset/20
